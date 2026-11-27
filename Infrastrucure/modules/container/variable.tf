@@ -1,0 +1,2 @@
+variable "cont" {}
+variable "stgid" {}
